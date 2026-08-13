@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@source ".";
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #0f0f0f;
+  color: #e5e7eb;
+  font-family: system-ui, sans-serif;
+}
+
+#root { min-height: 100vh; }
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  10%, 50%, 90% { transform: translateX(-8px); }
+  30%, 70% { transform: translateX(8px); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 10px currentColor; }
+  50% { box-shadow: 0 0 30px currentColor; }
+}
+
+.shake { animation: shake 0.5s ease-in-out; }
+.pulse-glow { animation: pulse-glow 1.5s ease-in-out infinite; }
